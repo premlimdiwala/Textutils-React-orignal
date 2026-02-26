@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/premlimdiwala/Textutils-React-orignal/static/css/main.d3f72f7c.css",
+    "main.js": "/premlimdiwala/Textutils-React-orignal/static/js/main.3cbff43d.js",
+    "static/js/453.0547c99f.chunk.js": "/premlimdiwala/Textutils-React-orignal/static/js/453.0547c99f.chunk.js",
+    "index.html": "/premlimdiwala/Textutils-React-orignal/index.html",
+    "main.d3f72f7c.css.map": "/premlimdiwala/Textutils-React-orignal/static/css/main.d3f72f7c.css.map",
+    "main.3cbff43d.js.map": "/premlimdiwala/Textutils-React-orignal/static/js/main.3cbff43d.js.map",
+    "453.0547c99f.chunk.js.map": "/premlimdiwala/Textutils-React-orignal/static/js/453.0547c99f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3f72f7c.css",
+    "static/js/main.3cbff43d.js"
+  ]
+}
